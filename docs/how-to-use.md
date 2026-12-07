@@ -294,6 +294,52 @@
 * Haunt: Clear "A Preta Predicament"
 * Foul: Talk to Slime NPC in Hamamatsucho
 
+### Special Conversations
+| Ally                 | Enemy            | Effect                        |
+| -------------------- | ---------------- | ----------------------------- |
+| Vishnu               | Hanuman          | Health Balm x2                |
+| Zeus                 | Daemon           | Stamina Balm x2               |
+| Fionn Mac Cumhaill   | Setanta          | Strength Balm x2              |
+| Norn (SMT5V)         | Dis              | Luck Balm x1                  |
+| Demeter              | Kaya-no-Hime     | Health Incense x3             |
+| Scathach             | Setanta          | Strength Incense x3           |
+| Forneus              | Decarabia        | Luck Incense x4               |
+| Yoshitsune           | Kurama Tengu     | Battle Sutra x1               |
+| Orthrus              | Cerberus         | Fire Sutra x1                 |
+| Chimera              | Cerberus         | Elec Sutra x1                 |
+| Koppa Tengu          | Kurama Tengu     | Force Sutra x1                |
+| Hayataro             | Nue              | Dark Sutra x1                 |
+| Loki (SMT5V)         | Fenrir           | Calamity Sutra x1             |
+| Dis (SMT5V)          | Valkyrie         | Aiding Sutra x1               |
+| Koppa Tengu (SMT5V)  | Karasu Tengu     | Grimoire x1                   |
+| Kurama Tengu (SMT5V) | Karasu Tengu     | Lavish Demon Box x1           |
+| Kaiwan               | Decarabia        | Life Stone x2                 |
+| Nozuchi (SMT5V)      | Kaya-no-Hime     | Ambrosia x3                   |
+| Hydra                | Cerberus         | Bead x1                       |
+| Cironnup             | Koropokkur       | Revival Bead x3               |
+| Odin                 | Valkyrie         | Balm of Life x1               |
+| Amanozako            | Koppa Tengu      | Chakra Drop x1, Chakra Pot x1 |
+| Belphegor            | Mermaid          | Amrita Shower x2              |
+| Nekomata (SMT5V)     | Senri            | Charm Gem x3                  |
+| Chimera              | Orthrus          | Confusion Gem x5              |
+| Mara                 | Girimekhala      | Critical Gem x1               |
+| Ganesha              | Girimekhala      | Attack Mirror x1              |
+| Manananggal          | Loup-garou       | Magic Mirror x1               |
+| Mermaid              | Kelpie           | Repulse Bell x1               |
+| Mermaid (SMT5V)      | Kelpie           | Magic Mirror x1               |
+| Inugami              | Shiki Ouji       | Dispel Charm x1               |
+| Belphegor            | Shiki Ouji       | Purge Charm x2                |
+| King Frost           | Jack Frost       | Battle Ends                   |
+| Cait Sith            | Nekomata         | Battle Ends                   |
+| Black Frost          | Jack Frost       | Battle Ends                   |
+| Mara                 | Slime            | Battle Ends                   |
+| Nahobeeho (SMT5V)    | Jack Frost       | Battle Ends                   |
+| Barong               | Rangda           | Swap to Enemy Phase           |
+| Hydra                | Yamata-no-Orochi | Swap to Enemy Phase           |
+| Loki                 | Valkyrie         | Swap to Enemy Phase           |
+| Adramelech           | Yurlungur        | Swap to Enemy Phase           |
+| Odin (SMT5V)         | Fenrir           | Swap to Enemy Phase           |
+
 ## Shin Megami Tensei: Devil Summoner
 ### Data Sources
 * https://gamefaqs.gamespot.com/psp/929271-shin-megami-tensei-devil-summoner/faqs/70850
